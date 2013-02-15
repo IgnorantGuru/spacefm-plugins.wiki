@@ -8,7 +8,7 @@ For installation instructions, see the [User's Manual](http://ignorantguru.githu
 
 For bugs, requests, or questions with the plugins below, please use [this issue tracker](https://github.com/IgnorantGuru/spacefm-plugins/issues).
 
-To be notified of updates to the plugins below, [watch](https://help.github.com/articles/watching-repositories) the [repo](https://github.com/IgnorantGuru/spacefm-plugins).  See [recent changes](https://github.com/IgnorantGuru/spacefm-plugins/commits/master).
+To be notified of updates to the plugins below, [watch](https://help.github.com/articles/watching-repositories) the [repo](https://github.com/IgnorantGuru/spacefm-plugins) or [subscribe to feed](https://github.com/IgnorantGuru/spacefm-plugins/commits/master.atom).  See [recent changes](https://github.com/IgnorantGuru/spacefm-plugins/commits/master).
 
 **USE AT YOUR OWN RISK!** It is your responsibility to evaluate the safety and applicability to your purposes of all plugins here. To preview the contents of a plugin, extract the tar.gz file and open each file it contains in a text editor. Or, install or copy the plugin in SpaceFM and use Design Mode to see the command or script the plugin uses before running it.  You can also browse the files at [IgnorantGuru's SpaceFM Plugins Repo](https://github.com/IgnorantGuru/spacefm-plugins/).
 
