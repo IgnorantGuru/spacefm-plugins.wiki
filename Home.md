@@ -1,6 +1,8 @@
-This page lists plugins developed by [IgnorantGuru](http://igurublog.wordpress.com/) for the [SpaceFM](http://ignorantguru.github.com/spacefm/) file manager.
+##IgnorantGuru's SpaceFM Plugins
 
-To see ALL SpaceFM Plugins, visit the [SpaceFM Plugins Wiki](https://github.com/IgnorantGuru/spacefm/wiki/plugins).
+This page lists plugins *developed by [IgnorantGuru](http://igurublog.wordpress.com/)* for the [SpaceFM](http://ignorantguru.github.com/spacefm/) file manager.
+
+To see *ALL SpaceFM Plugins*, visit the [SpaceFM Plugins Wiki](https://github.com/IgnorantGuru/spacefm/wiki/plugins).
 
 For installation instructions, see the [User's Manual](http://ignorantguru.github.com/spacefm/spacefm-manual-en.html#plugins-install).
 
@@ -8,7 +10,7 @@ For bugs, requests, or questions with the plugins below, please use [this issue 
 
 **USE AT YOUR OWN RISK!** It is your responsibility to evaluate the safety and applicability to your purposes of all plugins here. To preview the contents of a plugin, extract the tar.gz file and open each file it contains in a text editor. Or, install or copy the plugin in SpaceFM and use Design Mode to see the command or script the plugin uses before running it.  You can also browse the files at [IgnorantGuru's SpaceFM Plugins Repo](https://github.com/IgnorantGuru/spacefm-plugins/).
 
-***Please contribute!***  All plugins here are open source.  You are welcome to modify them, give them a new name, and [share your version](https://github.com/IgnorantGuru/spacefm/wiki/plugins).
+***Please contribute!***  All plugins here are open source.  You are encouraged to modify them, give them a new name, and [share your version](https://github.com/IgnorantGuru/spacefm/wiki/plugins).
 
 
 <a id="ig-burn-tools"><a href="#ig-burn-tools">IG Burn Tools</a></a>
