@@ -20,11 +20,11 @@ To be notified of updates to the plugins below, [watch](https://help.github.com/
 The IG Burn Tools plugin allows SpaceFM to be used as a simple GUI burning app.  While it can be used as-is, it also allows you to easily customize burn commands and add additional functionality.  You are also free to release modified versions of this plugin under a new name.  See [Screenshots](https://github.com/IgnorantGuru/spacefm-plugins/wiki/IG-Burn-Tools-Screenshots) & [README](https://github.com/IgnorantGuru/spacefm-plugins/blob/master/ig-burn-tools/src/cstm_697dd9ec/README) & [ChangeLog](https://github.com/IgnorantGuru/spacefm-plugins/blob/master/ig-burn-tools/src/cstm_697dd9ec/ChangeLog).  To be notified of updates, [watch](https://help.github.com/articles/watching-repositories) the [repo](https://github.com/IgnorantGuru/spacefm-plugins) or [subscribe to feed](https://github.com/IgnorantGuru/spacefm-plugins/commits/master.atom).
 
 **Requirements:**
-* spacefm v0.8.3 or later
+* [spacefm](http://ignorantguru.github.com/spacefm/) v0.8.3 or later
+* [udevil](http://ignorantguru.github.com/udevil/)
 * cdrecord OR cdrskin OR wodim         (OR customize your burn commands)
 <br>NOTE:  Use of the [genuine cdrtools](http://cdrecord.berlios.de/private/linux-dist.html) or cdrskin is recommended over wodim (cdrkit). 
 * mkisofs OR xorrisofs OR genisoimage  (OR customize your burn commands)
-* udevil
 * eject
 
 **Download:** [IG-Burn-Tools.spacefm-plugin.tar.gz](https://raw.github.com/IgnorantGuru/spacefm-plugins/master/ig-burn-tools/pkg/IG-Burn-Tools.spacefm-plugin.tar.gz) + [IG-Burn-Tools.spacefm-plugin.tar.gz.sig](https://raw.github.com/IgnorantGuru/spacefm-plugins/master/ig-burn-tools/pkg/IG-Burn-Tools.spacefm-plugin.tar.gz.sig)
