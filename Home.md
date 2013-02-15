@@ -8,6 +8,8 @@ For installation instructions, see the [User's Manual](http://ignorantguru.githu
 
 For bugs, requests, or questions with the plugins below, please use [this issue tracker](https://github.com/IgnorantGuru/spacefm-plugins/issues).
 
+To be notified of updates to the plugins below, [watch](https://help.github.com/articles/watching-repositories) the [repo](https://github.com/IgnorantGuru/spacefm-plugins).
+
 **USE AT YOUR OWN RISK!** It is your responsibility to evaluate the safety and applicability to your purposes of all plugins here. To preview the contents of a plugin, extract the tar.gz file and open each file it contains in a text editor. Or, install or copy the plugin in SpaceFM and use Design Mode to see the command or script the plugin uses before running it.  You can also browse the files at [IgnorantGuru's SpaceFM Plugins Repo](https://github.com/IgnorantGuru/spacefm-plugins/).
 
 ***Please contribute!***  All plugins here are open source.  You are encouraged to modify them, give them a new name, and [share your version](https://github.com/IgnorantGuru/spacefm/wiki/plugins).
@@ -15,7 +17,7 @@ For bugs, requests, or questions with the plugins below, please use [this issue 
 
 <a id="ig-burn-tools"><a href="#ig-burn-tools">IG Burn Tools</a></a>
 -------------------------
-The IG Burn Tools plugin allows SpaceFM to be used as a simple GUI burning app.  While it can be used as-is, it also allows you to easily customize burn commands and add additional functionality.  You are also free to release modified versions of this plugin under a new name.  [See README Instructions](http://spacefm.sourceforge.net/plugins/Burn-Tools-README) - [See Screenshot](http://spacefm.sourceforge.net/plugins/screenshot-burndisc.png)
+The IG Burn Tools plugin allows SpaceFM to be used as a simple GUI burning app.  While it can be used as-is, it also allows you to easily customize burn commands and add additional functionality.  You are also free to release modified versions of this plugin under a new name.  See [README](https://github.com/IgnorantGuru/spacefm-plugins/blob/master/ig-burn-tools/src/cstm_697dd9ec/README) & [ChangeLog](https://github.com/IgnorantGuru/spacefm-plugins/blob/master/ig-burn-tools/src/cstm_697dd9ec/ChangeLog).  To be notified of updates, [watch](https://help.github.com/articles/watching-repositories) the [repo](https://github.com/IgnorantGuru/spacefm-plugins).
 
 **Requirements:**
 * spacefm v0.8.3 or later
@@ -25,5 +27,5 @@ The IG Burn Tools plugin allows SpaceFM to be used as a simple GUI burning app. 
 * udevil
 * eject
 
-**Download:** [Burn-Tools.spacefm-plugin.tar.gz](http://spacefm.sourceforge.net/plugins/Burn-Tools.spacefm-plugin.tar.gz) + [Burn-Tools.spacefm-plugin.tar.gz.sig](http://spacefm.sourceforge.net/plugins/Burn-Tools.spacefm-plugin.tar.gz.sig) - Updated 2012-12-30 v0.5.1
+**Download:** [IG-Burn-Tools.spacefm-plugin.tar.gz](https://raw.github.com/IgnorantGuru/spacefm-plugins/master/ig-burn-tools/pkg/IG-Burn-Tools.spacefm-plugin.tar.gz) + [IG-Burn-Tools.spacefm-plugin.tar.gz.sig](https://raw.github.com/IgnorantGuru/spacefm-plugins/master/ig-burn-tools/pkg/IG-Burn-Tools.spacefm-plugin.tar.gz.sig)
 
