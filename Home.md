@@ -12,7 +12,7 @@ To be notified of updates to the plugins below, [watch](https://help.github.com/
 
 **USE AT YOUR OWN RISK!** It is your responsibility to evaluate the safety and applicability to your purposes of all plugins here. To preview the contents of a plugin, extract the tar.gz file and open each file it contains in a text editor. Or, install or copy the plugin in SpaceFM and use Design Mode to see the command or script the plugin uses before running it.  You can also browse the files at [IgnorantGuru's SpaceFM Plugins Repo](https://github.com/IgnorantGuru/spacefm-plugins/).
 
-***Please contribute!***  All plugins here are open source.  You are encouraged to modify them, give them a new name, and [share your version](https://github.com/IgnorantGuru/spacefm/wiki/plugins).
+***Please contribute!***  All plugins here are libre/licensed freely.  You are encouraged to modify them, give them a new name, and [share your version](https://github.com/IgnorantGuru/spacefm/wiki/plugins).
 
 
 <a id="ig-burn-tools"><a href="#ig-burn-tools">IG Burn Tools</a></a>
