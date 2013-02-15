@@ -2,7 +2,7 @@
 
 This page lists plugins *developed by [IgnorantGuru](http://igurublog.wordpress.com/)* for the [SpaceFM](http://ignorantguru.github.com/spacefm/) file manager.
 
-To see *ALL SpaceFM Plugins*, visit the [SpaceFM Plugins Wiki](https://github.com/IgnorantGuru/spacefm/wiki/plugins).
+To see ***ALL SpaceFM Plugins***, visit the [SpaceFM Plugins Wiki](https://github.com/IgnorantGuru/spacefm/wiki/plugins).
 
 For installation instructions, see the [User's Manual](http://ignorantguru.github.com/spacefm/spacefm-manual-en.html#plugins-install).
 
