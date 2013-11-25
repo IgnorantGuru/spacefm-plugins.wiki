@@ -15,6 +15,8 @@ To be notified of updates to the plugins below, [watch](https://help.github.com/
 ***Please contribute!***  All plugins here are libre/licensed freely.  You are encouraged to modify them, give them a new name, and [share your version](https://github.com/IgnorantGuru/spacefm/wiki/plugins).
 
 
+
+
 <a id="ig-burn-tools"><a href="#ig-burn-tools">IG Burn Tools</a></a>
 -------------------------
 The IG Burn Tools plugin allows SpaceFM to be used as a simple GUI burning app.  While it can be used as-is, it also allows you to easily customize burn commands and add additional functionality.  You are also free to release modified versions of this plugin under a new name.  See [Screenshots](https://github.com/IgnorantGuru/spacefm-plugins/wiki/IG-Burn-Tools-Screenshots) & [README](https://github.com/IgnorantGuru/spacefm-plugins/blob/master/ig-burn-tools/src/cstm_697dd9ec/README) & [ChangeLog](https://github.com/IgnorantGuru/spacefm-plugins/blob/master/ig-burn-tools/src/cstm_697dd9ec/ChangeLog).  To be notified of updates, [watch](https://help.github.com/articles/watching-repositories) the [repo](https://github.com/IgnorantGuru/spacefm-plugins) or [subscribe to feed](https://github.com/IgnorantGuru/spacefm-plugins/commits/master.atom).
@@ -28,4 +30,26 @@ The IG Burn Tools plugin allows SpaceFM to be used as a simple GUI burning app. 
 * eject
 
 **Download:** [IG-Burn-Tools.spacefm-plugin.tar.gz](https://raw.github.com/IgnorantGuru/spacefm-plugins/master/ig-burn-tools/pkg/IG-Burn-Tools.spacefm-plugin.tar.gz) + [IG-Burn-Tools.spacefm-plugin.tar.gz.sig](https://raw.github.com/IgnorantGuru/spacefm-plugins/master/ig-burn-tools/pkg/IG-Burn-Tools.spacefm-plugin.tar.gz.sig)
+
+
+
+
+
+<a id="ig-paste-into"><a href="#ig-paste-into">IG Paste Into</a></a>
+-------------------------
+Paste Into pastes clipboard files into a single selected folder, or else 
+into the current folder.  It is intended to replace or supplement SpaceFM's 
+built-in Paste command.
+
+This plugin is designed to be added to the file list's right-click menu.  To 
+add it there, right-click on a file and then right-click on any menu item 
+such as Copy.  Select New|Import|URL from the design menu and enter [this link](https://raw.github.com/IgnorantGuru/spacefm-plugins/master/ig-paste-into/pkg/IG-Paste-Into.spacefm-plugin.tar.gz).
+
+
+See [README](https://github.com/IgnorantGuru/spacefm-plugins/blob/master/ig-paste-into/src/cstm_3e9d8fc5/README).  To be notified of updates, [watch](https://help.github.com/articles/watching-repositories) the [repo](https://github.com/IgnorantGuru/spacefm-plugins) or [subscribe to feed](https://github.com/IgnorantGuru/spacefm-plugins/commits/master.atom).
+
+**Requirements:**
+* [spacefm](http://ignorantguru.github.io/spacefm/) v0.8.7 or later
+
+**Download:** [IG-Paste-Into.spacefm-plugin.tar.gz](https://raw.github.com/IgnorantGuru/spacefm-plugins/master/ig-paste-into/pkg/IG-Paste-Into.spacefm-plugin.tar.gz) + [sig](https://raw.github.com/IgnorantGuru/spacefm-plugins/master/ig-paste-into/pkg/IG-Paste-Into.spacefm-plugin.tar.gz.sig)
 
