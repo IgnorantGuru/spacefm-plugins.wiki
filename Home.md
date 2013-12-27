@@ -46,7 +46,7 @@ add it there, right-click on a file and then right-click on any menu item
 such as Copy.  Select New|Import|URL from the design menu and enter [this link](https://raw.github.com/IgnorantGuru/spacefm-plugins/master/ig-paste-into/pkg/IG-Paste-Into.spacefm-plugin.tar.gz).
 
 
-See [README](https://github.com/IgnorantGuru/spacefm-plugins/blob/master/ig-paste-into/src/cstm_3e9d8fc5/README), [view the script](https://github.com/IgnorantGuru/spacefm-plugins/raw/master/ig-paste-into/src/cstm_3e9d8fc5/exec.sh).  To be notified of updates, [watch](https://help.github.com/articles/watching-repositories) the [repo](https://github.com/IgnorantGuru/spacefm-plugins) or [subscribe to feed](https://github.com/IgnorantGuru/spacefm-plugins/commits/master.atom).
+See [README](https://raw.github.com/IgnorantGuru/spacefm-plugins/master/ig-paste-into/src/cstm_07ce0964/README), [view the script](https://github.com/IgnorantGuru/spacefm-plugins/blob/master/ig-paste-into/src/cstm_07ce0964/exec.sh).  To be notified of updates, [watch](https://help.github.com/articles/watching-repositories) the [repo](https://github.com/IgnorantGuru/spacefm-plugins) or [subscribe to feed](https://github.com/IgnorantGuru/spacefm-plugins/commits/master.atom).
 
 **Requirements:**
 * [spacefm](http://ignorantguru.github.io/spacefm/) v0.8.7 or later
