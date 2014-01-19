@@ -53,3 +53,28 @@ See [README](https://raw.github.com/IgnorantGuru/spacefm-plugins/master/ig-paste
 
 **Download:** [IG-Paste-Into.spacefm-plugin.tar.gz](https://raw.github.com/IgnorantGuru/spacefm-plugins/master/ig-paste-into/pkg/IG-Paste-Into.spacefm-plugin.tar.gz) + [sig](https://raw.github.com/IgnorantGuru/spacefm-plugins/master/ig-paste-into/pkg/IG-Paste-Into.spacefm-plugin.tar.gz.sig)
 
+
+
+
+
+<a id="ig-spacetv"><a href="#ig-spacetv">IG SpaceTV</a></a>
+-------------------------
+The IG SpaceTV plugin is ideal for an HTPC setup or any media PC.
+
+SpaceTV adds resumable video playback to SpaceFM via the [mpv video player](http://mpv.io). mpv is an actively developed and feature-rich fork of the mplayer/mplayer2 video players.
+
+SpaceTV allows you to play videos in fullscreen without a video player window, resuming videos from their last position and restoring mpv volume and other settings.  It can also resume the last played video or prior videos.  mpv options may be set globally and on a per video basis.
+
+To get the most out of this plugin, **be sure to read the INSTALLATION section** of [README](https://raw.github.com/IgnorantGuru/spacefm-plugins/master/ig-spacetv/src/cstm_325c1cf6/README).  It's best to read the whole file.
+
+The [spacetv.sh script](https://raw.github.com/IgnorantGuru/spacefm-plugins/master/ig-spacetv/src/cstm_325c1cf6/spacetv.sh) can also be used independently of SpaceFM for resumeable playback.  It requires only mpv.  Run <code>spacetv.sh --help</code>
+
+To be notified of updates, [watch](https://help.github.com/articles/watching-repositories) the [repo](https://github.com/IgnorantGuru/spacefm-plugins) or [subscribe to feed](https://github.com/IgnorantGuru/spacefm-plugins/commits/master.atom).
+
+**Requirements:**
+* [spacefm](http://ignorantguru.github.io/spacefm/) v0.9.0 or later
+* [mpv](http://mpv.io)
+* mpv recommends ffmpeg (or libav)  [see wiki comparison article](https://github.com/mpv-player/mpv/wiki/FFmpeg-versus-Libav)
+
+**Download:** [IG-SpaceTV.spacefm-plugin.tar.gz](https://raw.github.com/IgnorantGuru/spacefm-plugins/master/ig-spacetv/pkg/IG-SpaceTV.spacefm-plugin.tar.gz) + [sig](https://raw.github.com/IgnorantGuru/spacefm-plugins/master/ig-spacetv/pkg/IG-SpaceTV.spacefm-plugin.tar.gz.sig)
+
