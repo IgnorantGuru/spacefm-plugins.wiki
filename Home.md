@@ -65,7 +65,7 @@ SpaceTV adds resumable video playback to SpaceFM via the [mpv video player](http
 
 SpaceTV allows you to play videos in fullscreen without a video player window, resuming videos from their last position and restoring mpv volume and other settings.  It can also resume the last played video or prior videos.  mpv options may be set globally and on a per video basis.
 
-To get the most out of this plugin, **be sure to read the INSTALLATION section** of [README](https://raw.github.com/IgnorantGuru/spacefm-plugins/master/ig-spacetv/src/cstm_325c1cf6/README).  It's best to read the whole file.
+To get the most out of this plugin, **be sure to read the INSTALLATION section** of [README](https://raw.github.com/IgnorantGuru/spacefm-plugins/master/ig-spacetv/src/cstm_325c1cf6/README).  It's best to read the whole file.  Also see the [release announcement](http://igurublog.wordpress.com/2014/01/19/introducing-spacetv-a-new-spacefm-plugin-for-home-theaters/) for an introduction.
 
 The [spacetv.sh script](https://raw.github.com/IgnorantGuru/spacefm-plugins/master/ig-spacetv/src/cstm_325c1cf6/spacetv.sh) can also be used independently of SpaceFM for resumeable playback.  It requires only mpv.  Run <code>spacetv.sh --help</code>
 
