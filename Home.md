@@ -78,3 +78,21 @@ To be notified of updates, [watch](https://help.github.com/articles/watching-rep
 
 **Download:** [IG-SpaceTV.spacefm-plugin.tar.gz](https://raw.github.com/IgnorantGuru/spacefm-plugins/master/ig-spacetv/pkg/IG-SpaceTV.spacefm-plugin.tar.gz) + [sig](https://raw.github.com/IgnorantGuru/spacefm-plugins/master/ig-spacetv/pkg/IG-SpaceTV.spacefm-plugin.tar.gz.sig)
 
+
+
+
+
+<a id="ig-example-app"><a href="#ig-example-app">IG Example Application</a></a>
+-------------------------
+Example Application doesn't do anything useful, but the script demonstrates one method of controlling SpaceFM Dialog from a script, effectively making a small application.  The widgets shown in the Example Application, and their functions, are arbitrary and unimportant, and may be replaced with whatever widgets your application requires.  The method of communication/control between the script's main loop and the running dialog is the primary purpose of this example.
+
+In simpler examples, SpaceFM Dialog may be used to show a dialog, and interacting with the dialog may execute some simple commands, as shown in multiple examples in the [user's manual](http://ignorantguru.github.io/spacefm/spacefm-manual-en.html#dialog).  When the dialog is closed, the script may then perform a function based on what the user had entered in the dialog.
+
+However, in an application, we want the dialog window to stay open and perform more extensive actions as the user interacts with it, not just when the dialog is closed.  This is more like writing an application in Python or C, where a window is shown, then a main loop is run which handles events in the window and runs code blocks to respond.  In Example Application, such a main loop is setup in bash, with events and dialog commands communicated via pipes.  [Read more...](https://raw.githubusercontent.com/IgnorantGuru/spacefm-plugins/master/ig-example-app/src/cstm_66ed13fb/README)
+
+See [README](https://raw.githubusercontent.com/IgnorantGuru/spacefm-plugins/master/ig-example-app/src/cstm_66ed13fb/README), [view the script](https://github.com/IgnorantGuru/spacefm-plugins/blob/master/ig-example-app/src/cstm_66ed13fb/exec.sh).  To be notified of updates, [watch](https://help.github.com/articles/watching-repositories) the [repo](https://github.com/IgnorantGuru/spacefm-plugins) or [subscribe to feed](https://github.com/IgnorantGuru/spacefm-plugins/commits/master.atom).
+
+**Requirements:**
+* [spacefm](http://ignorantguru.github.io/spacefm/) v0.9.3 or later is recommended
+
+**Download:** [Example-Application.spacefm-plugin.tar.gz](https://raw.githubusercontent.com/IgnorantGuru/spacefm-plugins/master/ig-example-app/pkg/Example-Application.spacefm-plugin.tar.gz) + [sig](https://raw.githubusercontent.com/IgnorantGuru/spacefm-plugins/master/ig-example-app/pkg/Example-Application.spacefm-plugin.tar.gz.sig)
