@@ -82,7 +82,7 @@ To be notified of updates, [watch](https://help.github.com/articles/watching-rep
 
 
 
-<a id="ig-example-app"><a href="#ig-example-app">IG Example Application</a></a>
+<a id="ig-example-application"><a href="#ig-example-application">IG Example Application</a></a>
 -------------------------
 Example Application doesn't do anything useful, but the script demonstrates one method of controlling SpaceFM Dialog from a script, effectively making a small application.  The widgets shown in the Example Application, and their functions, are arbitrary and unimportant, and may be replaced with whatever widgets your application requires.  The method of communication/control between the script's main loop and the running dialog is the primary purpose of this example.
 
