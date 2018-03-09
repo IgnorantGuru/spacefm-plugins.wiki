@@ -1,7 +1,8 @@
-###Screenshots of the [IG Burn Tools](https://github.com/IgnorantGuru/spacefm-plugins/wiki#wiki-ig-burn-tools) Plugin (GTK3 with Adwaita theme)
+### Screenshots of the [IG Burn Tools](https://github.com/IgnorantGuru/spacefm-plugins/wiki#wiki-ig-burn-tools) Plugin (GTK3 with Adwaita theme)
 
 <br><br>
 <center>
+
 ![Burn Disc](http://spacefm.sourceforge.net/plugins/screenshot-ig-burn-tools-burn-disc.png)
 
 ![Configure](http://spacefm.sourceforge.net/plugins/screenshot-ig-burn-tools-configure.png)
